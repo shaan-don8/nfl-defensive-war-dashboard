@@ -15,7 +15,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-DATA_PATH = Path("data/defensive_war_by_player_season_with_tiers_2022_2025.csv")
+DATA_PATH = Path("defensive_war_by_player_season_with_tiers_2022_2025.csv")
 EPA_PER_WIN = 37.5
 
 # ============================================================
